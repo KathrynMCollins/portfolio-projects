@@ -4,27 +4,9 @@
 **When:** September to October 2026
 **Author:** Kathryn Collins
 
-These memos are rewritten from real records: an investment proposal I wrote for leadership and three architecture decision records where I was the decider for an internal knowledge base. They are generalized for a public portfolio, with people, customers, internal names and identifiers removed. Each one shows a different kind of judgment: team structure, process, platform and risk. Options are reconstructed from each record's context where the record does not list them. Where the outcome is not in the record, the memo says so.
+These memos are rewritten from real records: three architecture decision records where I was the decider for an internal knowledge base, and an investment proposal I wrote for leadership. They are generalized for a public portfolio, with people, customers, internal names and identifiers removed. Each one shows a different kind of judgment: process, platform, risk and sequencing. Options are reconstructed from each record's context where the record does not list them. Where the outcome is not in the record, the memo says so.
 
-## 1. Which capability to staff first
-
-**Status:** partly resolved
-**Kind of judgment:** organization and team
-
-**Context.** Documentation was learning about product changes after they shipped. Release coordination had no owner and was being absorbed by me, alongside the AI tooling work the team was measured on. Several major launches were due in the same window. The proposal asked for two new capabilities: product-area documentation with an engineering lean, and release readiness ownership covering release intake and a readiness checklist.
-
-**Options considered.**
-- Ask for more writing capacity only. More capacity for the same reactive catch-up work.
-- Ask for both capabilities, as a package.
-- Ask for both, and state in advance which to take if only one is approved.
-
-**Decision.** Ask for both, and say plainly: if only one is approved, take release readiness. Place it above the documentation team, not inside it.
-
-**Reasoning.** The bottleneck was warning, not writing. Writing capacity added today would do the same late work at higher volume; release readiness changes when the team finds out, and process is the one thing headcount cannot substitute for. Placement mattered as much as the capability: if it reported into documentation, its requests would read as "documentation wants something" and the gate would stay advisory. The proposal also said that a planned shift toward pipeline work depended on the product-area capability, so approving one without the other would quietly cancel the shift. Stating that up front made it a choice rather than a discovery.
-
-**What happened after.** Added writing capacity was approved and is being onboarded, the option this memo argued was not enough on its own. Neither the release readiness nor the product-area capability has been decided in the records I drew on, so whether the warning problem gets solved is still open.
-
-## 2. Ask for what a feature's stage owes, not for everything
+## 1. Ask for what a feature's stage owes, not for everything
 
 **Status:** accepted
 **Kind of judgment:** process
@@ -42,7 +24,7 @@ These memos are rewritten from real records: an investment proposal I wrote for 
 
 **What happened after.** The record was accepted. Its first sweep made about one in nine of the asks a flat checklist would have made. At the time it was written, the tracker read had not yet run, and the page said so instead of hiding it. Later results are not in the record.
 
-## 3. Where the source of record lives
+## 2. Where the source of record lives
 
 **Status:** proposed
 **Kind of judgment:** platform and tooling
@@ -61,7 +43,7 @@ These memos are rewritten from real records: an investment proposal I wrote for 
 
 **What happened after.** Not yet known. The record is proposed, and until it is accepted the one-way rule stands.
 
-## 4. Gating a connector before it reads real content
+## 3. Gating a connector before it reads real content
 
 **Status:** proposed
 **Kind of judgment:** risk
@@ -78,3 +60,21 @@ These memos are rewritten from real records: an investment proposal I wrote for 
 **Reasoning.** A flag that produces a green run cannot show that a gate is unmet. With sources enabled and credentials absent, the job now fails loudly and names every unreachable source.
 
 **What happened after.** An early run damaged many files because I enabled the credentials before the fix had merged. I repaired it the next day. The record keeps that history and the lesson that came from it: land the code before the credentials. A later proposal, since implemented, took one pipeline off credentials entirely.
+
+## 4. Which capability to staff first
+
+**Status:** partly resolved
+**Kind of judgment:** sequencing and organization
+
+**Context.** Documentation was learning about product changes after they shipped. Release coordination had no owner and was being absorbed by me, alongside the AI tooling work the team was measured on. Several major launches were due in the same window. The proposal asked for two new capabilities: product-area documentation with an engineering lean, and release readiness ownership covering release intake and a readiness checklist.
+
+**Options considered.**
+- Ask for more writing capacity only. More capacity for the same reactive catch-up work.
+- Ask for both capabilities, as a package.
+- Ask for both, and state in advance which to take if only one is approved.
+
+**Decision.** Ask for both, and say plainly: if only one is approved, take release readiness. Place it above the documentation team, not inside it.
+
+**Reasoning.** The bottleneck was warning, not writing. Writing capacity added today would do the same late work at higher volume; release readiness changes when the team finds out, and process is the one thing headcount cannot substitute for. Placement mattered as much as the capability: if it reported into documentation, its requests would read as "documentation wants something" and the gate would stay advisory. The proposal also said that a planned shift toward pipeline work depended on the product-area capability, so approving one without the other would quietly cancel the shift. Stating that up front made it a choice rather than a discovery.
+
+**What happened after.** Added writing capacity was approved and is being onboarded, the option this memo argued was not enough on its own. Neither the release readiness nor the product-area capability has been decided in the records I drew on, so whether the warning problem gets solved is still open.

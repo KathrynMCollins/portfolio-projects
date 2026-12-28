@@ -1,12 +1,12 @@
-# Sizing a documentation capacity gap and making the investment case
+# Measuring documentation demand from engineering's own tracker
 
-**Type:** Case study: capacity planning, an investment case to leadership and team design
+**Type:** Case study: demand analysis, sampling method and an options paper for leadership
 **When:** August to October 2026
 **Author:** Kathryn Collins
 
 ## What this shows
 
-Planning and team leadership for a documentation function that fell behind its product. I measured the gap instead of asserting it, split one complaint into three problems with different fixes, put the options to the decision-maker with their risks attached, and told the same argument differently to executives, product leaders, engineering leaders and the field. Every figure in the handoff behind the leadership slides carried a label saying how much weight it could bear.
+Analysis used to change a decision. I measured the gap instead of asserting it, with a hand-labeled sample of engineering's own issues, split one complaint into three problems with different fixes, and put the options to the decision-maker with their risks attached. Every figure in the handoff behind the leadership slides carried a label saying how much weight it could bear.
 
 Portfolio note: customer names, people, internal product and team names, tools and dollar figures are removed or generalized. Figures are rounded or expressed as ratios.
 
@@ -64,13 +64,9 @@ The wider investment proposal had a full version and a plain-language version wi
 
 In the handoff I wrote for building the leadership slides, every claim was marked as coming from the capacity deck, verified against the knowledge base repository, or derived from a hand-authored dependency map; anything unmarked was framing, not evidence. Warnings traveled with the numbers: nobody should staff to the 5 to 7 times figure, the build horizon for Option B was the softest number, and customer quotes were to be pulled from the source rather than paraphrased. The investment proposal's instrumentation section said up front that none of its three headline numbers could yet be measured. Claude helped: the handoff was written so a Claude session could build the leadership slides, and the product leadership deck says it was made with one of the team's Claude skills.
 
-## Team design as part of the plan
-
-The investment proposal treated team design as part of the fix: one function with a writing-to-systems gradient, product-area ownership with an engineering lean, and a release readiness function placed above the documentation team, with a planned shift toward pipeline work depending on the product-area ownership. I also defined how a hybrid manager and builder position and engineering-leaning documentation work fit the team. The reasoning behind which capability to staff first is in the [decision memos](../samples/decision-memos.md).
-
 ## What was decided
 
-The executive deck records the two automation projects as committed and blocked on dependencies outside the team. Added writing capacity was approved, and onboarding is under way. That matches the first step of the team's recommendation, though no record names Option A or B as the chosen path. The records I drew on do not show a decision on the proposed team changes.
+The executive deck records the two automation projects as committed and blocked on dependencies outside the team. Added writing capacity was approved, and onboarding is under way. That matches the first step of the team's recommendation, though no record names Option A or B as the chosen path. The proposal also covered team structure; the records I drew on do not show a decision on that part. The reasoning is in the [decision memos](../samples/decision-memos.md).
 
 ## Limitations
 

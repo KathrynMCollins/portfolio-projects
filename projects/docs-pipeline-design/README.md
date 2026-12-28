@@ -1,6 +1,6 @@
 # Self-regenerating docs pipeline: system design and prototype
 
-**Type:** Documentation management, with systems design
+**Type:** Systems design and prototyping
 **When:** September 2026
 **Author:** Kathryn Collins
 **Tools:** Playwright, TypeScript, YAML, Zod, Node.js, WebVTT captions, Claude Code

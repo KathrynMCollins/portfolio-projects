@@ -1,6 +1,6 @@
 # Accessible brand UI kit and design review guide
 
-**Type:** Documentation management, with design systems and accessibility
+**Type:** Design systems and accessibility
 **When:** October to November 2026
 **Author:** Kathryn Collins
 **Tools:** HTML, CSS custom properties (design tokens), vanilla JavaScript, axe-core, Playwright, Python, Claude Code

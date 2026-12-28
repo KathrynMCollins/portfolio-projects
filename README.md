@@ -1,11 +1,14 @@
 # Portfolio
 
-Kathryn Collins, Senior Manager of Content Operations at BigPanda. I lead documentation programs and edit the standards behind them, for human readers and for the AI models that now read and draft docs too. [About me, experience and LinkedIn](about.md).
+Kathryn Collins, content systems and documentation at BigPanda. I design and build the systems that keep technical documentation accurate: pipelines, information architecture, editorial standards, and the review gates that AI-assisted drafts pass before anyone reads them. [About me, experience and LinkedIn](about.md).
 
 ## Reading paths
 
-### [Documentation leadership](docs-lead/)
-Owning a docs program end to end: information architecture, docs as code, docs written for AI readers, measurement, and the automation behind it, held to human review.
+### [Content systems engineering](content-systems/)
+Principal-level individual work: systems designed, built, tested and corrected from their own run logs, with the decisions behind them on record.
+
+### [Docs lead](docs-lead/)
+Hands-on technical lead for a docs surface end to end: docs as code, information architecture, docs written for AI readers, measurement, and standards other teams adopt.
 
 ### [Technical editing](technical-editor/)
 Review systems for AI-assisted publishing: editorial standards a model can apply, checks a person can trust, and a pre-registered test of five models against one style standard.
@@ -19,7 +22,7 @@ The paths share the same piece pages and differ in order and framing. Internal n
 - `talks/`: talk materials.
 - `test-kit/`: the test kit the case study and talk are built on.
 - `projects/<project-name>/`: one page per project.
-- `docs-lead/`, `technical-editor/`: reading paths. Each piece page is shared; a path page only orders and frames them.
+- `content-systems/`, `docs-lead/`, `technical-editor/`: reading paths. Each piece page is shared; a path page only orders and frames them.
 
 ## Contributing notes
 

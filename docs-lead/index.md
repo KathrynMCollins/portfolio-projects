@@ -1,18 +1,18 @@
 ---
 title: Docs lead path
-description: Documentation ownership, information architecture, docs written for AI readers, and the measurement and automation behind them.
+description: Hands-on docs lead work across docs as code, information architecture, docs for AI readers, measurement and standards.
 layout: home
 eyebrow: Reading path
-hero_title: Documentation leadership, for human and AI readers
-hero_lead: Owning a docs program end to end, from information architecture and docs as code to docs written for AI models, with automation held to human review and measured.
+hero_title: Hands-on docs lead, for human and AI readers
+hero_lead: Technical ownership of docs end to end, from information architecture and docs as code to docs written for AI models, with automation held to human review and measured.
 hero_actions:
   - label: Read the API reference restructure
     url: /projects/api-docs-cleanup/
-  - label: See the other path
-    url: /technical-editor/
+  - label: See the content systems path
+    url: /content-systems/
 ---
 
-Kathryn Collins, Senior Manager of Content Operations at BigPanda. I lead documentation and knowledge programs: I size what a team can carry and make the case for what it needs, decide where content lives and who owns it, and build the review and publishing processes that keep docs accurate as products change. AI tools are part of that work, held to the same standards and human review as everything else. [About me, experience and LinkedIn](../about.md).
+Kathryn Collins, content systems and documentation at BigPanda. I lead by doing the work: I decide where content lives and who owns it, write the standards, build the pipelines that publish docs, and set the review gates that keep them accurate as products change. AI tools are part of that work, held to the same standards and human review as everything else. [About me, experience and LinkedIn](../about.md).
 
 ## Pieces
 
@@ -62,19 +62,19 @@ Shows which changes the evidence supports, what is not recorded, and how the rec
 A measurement model that counts goals instead of conversations and turns unanswered questions into a docs backlog.
 Written for leadership and the docs team at once, with redaction rules for transcript data and the evidence's limits stated.
 
+#### [Measuring documentation demand from engineering's own tracker](../case-studies/docs-capacity-and-investment-case.md)
+A hand-labeled sample of engineering's issues, scaled by team, split one complaint into three workloads with different fixes.
+Shows sampling with ranges, two options with their risks, and every figure labeled by confidence.
+
 #### [Doc impact digest: automated documentation triage from engineering work](../projects/doc-impact-digest/README.md)
 Engineering work is triaged for docs impact when it starts and after it ships, and each docs stage produces a ticket, a draft or a notice.
 Includes the Feature Name Registry, decision records, security review, and fixes drawn from its own run logs.
 
 
-### Owning the program
-
-#### [Sizing a documentation capacity gap and making the investment case](../case-studies/docs-capacity-and-investment-case.md)
-Demand measured from engineering's own tracker, split into three workloads with different fixes, and two options put to leadership with their risks.
-Shows the same argument retold for executives, product and engineering leaders and the field, with every figure labeled by confidence.
+### Setting standards and direction
 
 #### [Decision memos](../samples/decision-memos.md)
-Four one-page memos rewritten from real proposals and decision records: which capability to staff first, a readiness ladder for release guides, where a source of record lives, and a security gate.
+Four one-page memos rewritten from real proposals and decision records: a readiness ladder for release guides, where a source of record lives, a security gate, and which capability to add first.
 Each states the options, the reasoning and what happened after, or says the outcome is not yet known.
 
 #### [Feature name governance across docs, product and marketing](../case-studies/feature-name-governance.md)

@@ -19,7 +19,7 @@
 <meta property="og:image" content="{{ '/assets/img/og-card.png' | absolute_url }}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Kathryn Collins. Documentation leadership and technical editing.">
+<meta property="og:image:alt" content="Kathryn Collins. Content systems, documentation and technical editing.">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -42,6 +42,7 @@
     <nav class="site-nav" aria-label="Main">
       <ul>
         <li><a href="{{ '/' | relative_url }}"{% if page.url == "/" %} aria-current="page"{% endif %}>Work</a></li>
+        <li><a href="{{ '/content-systems/' | relative_url }}"{% if page.url contains '/content-systems/' %} aria-current="page"{% endif %}>Content systems</a></li>
         <li><a href="{{ '/docs-lead/' | relative_url }}"{% if page.url contains '/docs-lead/' %} aria-current="page"{% endif %}>Docs lead</a></li>
         <li><a href="{{ '/technical-editor/' | relative_url }}"{% if page.url contains '/technical-editor/' %} aria-current="page"{% endif %}>Technical editor</a></li>
         <li><a href="{{ '/talks/same-standard-different-readers/' | relative_url }}"{% if page.url contains '/talks/' %} aria-current="page"{% endif %}>Talk</a></li>
@@ -69,7 +70,7 @@
 <footer class="site-footer">
   <div class="wrap footer-inner">
     <p>Content, design direction, accessibility decisions and review by Kathryn Collins. Built with Claude Code.</p>
-    <p>Internal names, identifiers and figures are removed or generalized. <a href="https://www.linkedin.com/in/kathryn-collins-34237320b">LinkedIn</a> · <a href="{{ site.repository_url }}">Source on GitHub</a>.</p>
+    <p>Internal names, identifiers and figures are removed or generalized. <a href="https://www.linkedin.com/in/kathryn-collins-34237320b">LinkedIn</a> · <a href="{{ site.github.repository_url }}">Source on GitHub</a>.</p>
   </div>
 </footer>
 </body>

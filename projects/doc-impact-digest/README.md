@@ -1,6 +1,6 @@
 # Doc impact digest: automated documentation triage from engineering work
 
-**Type:** Documentation management, with process design and automation
+**Type:** Content systems engineering, with process design and automation
 **When:** September to October 2026
 **Author:** Kathryn Collins
 **Tools:** Linear, Confluence, Slack, Python, TypeScript, a serverless host, GitHub Actions, Claude (AI audit step), Architecture Decision Records

@@ -1,6 +1,6 @@
 # API reference cleanup and docs-as-code pipeline
 
-**Type:** Documentation management, with technical writing and editing
+**Type:** Docs-as-code engineering, with technical writing and editing
 **When:** October to November 2026
 **Author:** Kathryn Collins
 **Tools:** Apidog, OpenAPI, GitHub Actions, Python, Paligo, Vale, Claude Code

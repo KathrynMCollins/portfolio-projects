@@ -1,6 +1,6 @@
 # Analytics framework for a docs AI assistant
 
-**Type:** Documentation management, with content strategy and analytics
+**Type:** Measurement design, with content strategy and analytics
 **When:** October 2026
 **Author:** Kathryn Collins
 **Tools:** Transcript analysis, Google Analytics 4 data, Python, Claude Code

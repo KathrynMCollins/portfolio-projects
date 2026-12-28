@@ -1,6 +1,6 @@
 # AI assistant skills for a technical documentation team
 
-**Type:** Documentation management, with style governance and AI-assisted content operations
+**Type:** Content systems engineering, with style governance and AI-assisted content operations
 **When:** September to November 2026
 **Author:** Kathryn Collins
 **Tools:** Claude skills (Markdown instructions and reference files), Python, Vale, Git, Linear, Confluence, Paligo, Claude Code

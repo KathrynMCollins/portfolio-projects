@@ -1,6 +1,6 @@
 # Internal knowledge base designed as a catalog, not a warehouse
 
-**Type:** Content management and information architecture, with governance and an internal site
+**Type:** Information architecture, with governance and an internal site
 **When:** June to November 2026
 **Author:** Kathryn Collins
 **Tools:** Markdown with YAML frontmatter (Open Knowledge Format), Git and GitHub, Confluence, Python and Node validators, a static site, Claude Code, Architecture Decision Records

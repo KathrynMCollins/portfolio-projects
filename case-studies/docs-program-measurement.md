@@ -7,7 +7,7 @@
 
 ## What this shows
 
-Running a documentation program on evidence for several years, and changing the measurement when the questions changed. A monthly traffic workbook gained an internal survey, release-level and annual comparisons, and finally goals set per page type, so exit rate could count as success on one page and a warning on another.
+Measuring documentation on evidence for several years, and changing the measurement when the questions changed. A monthly traffic workbook gained an internal survey, release-level and annual comparisons, and finally goals set per page type, so exit rate could count as success on one page and a warning on another.
 
 Portfolio note: traffic and survey figures are shown as trends, ratios and rounded percentages. Respondent comments are paraphrased. Page names, internal tools and people are removed.
 
@@ -62,7 +62,7 @@ In May 2022 I trained product managers in four stages of writing: plan for the a
 - A consistent record from 2021 to late 2023, ending in page-type goals with a baseline instead of single-number judgments.
 - Survey priorities matched to structural changes visible in the site's own data, and release-level evidence that readers moved to new pages.
 - Later use. The [analytics framework for a docs AI assistant](../projects/ai-widget-analytics/README.md) used older site analytics as its traffic baseline and keeps low-traffic pages the assistant cites often, the same caution the page-type goals built in.
-- One theme recurs: the 2021 survey asked for timely updates and easier finding, and feedback for the 2026 [capacity and investment case](docs-capacity-and-investment-case.md) asked for advance notice of changes and findability. That case measured demand from engineering's tracker, not traffic.
+- One theme recurs: the 2021 survey asked for timely updates and easier finding, and feedback for the 2026 [documentation demand analysis](docs-capacity-and-investment-case.md) asked for advance notice of changes and findability. That case measured demand from engineering's tracker, not traffic.
 
 ## Limitations
 

@@ -8,11 +8,11 @@ hero_lead: Standards a model can apply, checks a person can trust, and clear sta
 hero_actions:
   - label: Read the model variance study
     url: /case-studies/model-variance-study.html
-  - label: See the other path
-    url: /docs-lead/
+  - label: See the content systems path
+    url: /content-systems/
 ---
 
-Kathryn Collins, Senior Manager of Content Operations at BigPanda. I am a technical editor who builds review systems for AI-assisted publishing: standards a model can apply, checks a person can trust, and clear statements of what each piece of work does not show.
+Kathryn Collins, content systems and documentation at BigPanda. I am a technical editor who builds review systems for AI-assisted publishing: standards a model can apply, checks a person can trust, and clear statements of what each piece of work does not show.
 
 ## Pieces
 
